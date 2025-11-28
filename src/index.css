@@ -1,0 +1,137 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Premium Medical Design System - Light Blue Theme */
+    
+    /* Primary: Deep Medical Blue (#1E4D8C) - Trust, precision */
+    --primary: 213 66% 33%;
+    --primary-foreground: 0 0% 100%;
+    --primary-light: 213 60% 44%; /* #2D6AB0 */
+    
+    /* Secondary/Accent: Modern Teal (#1CA8A6) - CTAs, highlights */
+    --accent: 179 70% 39%;
+    --accent-foreground: 0 0% 100%;
+    
+    /* Backgrounds - Light Blue Theme */
+    --background: 210 55% 97%; /* Very light blue #F4F8FB */
+    --background-soft: 214 60% 95%; /* #EAF2FC - Soft light blue */
+    --background-gradient-start: 210 60% 98%; /* #F7FBFE */
+    --background-gradient-end: 214 65% 95%; /* #E8F2FC */
+    --foreground: 214 60% 11%; /* #0A1A2F - Dark navy main text */
+    
+    /* Card & Surfaces - Soft blue white */
+    --card: 210 60% 99%; /* #FCFDFE - Almost white with blue tint */
+    --card-foreground: 214 60% 11%;
+    --card-hover: 210 60% 96%; /* #F0F7FC */
+    
+    /* Muted/Neutral sections - Light blue */
+    --muted: 214 55% 96%; /* #ECF3FA */
+    --muted-foreground: 215 16% 47%; /* #64748B */
+    
+    /* Secondary surfaces - Light blue */
+    --secondary: 214 60% 97%; /* #EFF5FC */
+    --secondary-foreground: 213 66% 33%;
+    
+    /* Popovers & Dropdowns */
+    --popover: 0 0% 100%;
+    --popover-foreground: 214 60% 11%;
+    
+    /* Borders & Inputs */
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 213 66% 33%;
+    
+    /* Destructive actions */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    
+    /* Highlight/Warning color */
+    --warning: 43 100% 50%; /* #FFB800 */
+    --warning-foreground: 0 0% 0%;
+    
+    /* Text variants */
+    --text-light: 215 20% 35%; /* #475569 */
+    --text-muted: 215 16% 47%; /* #64748B */
+    --text-headline: 0 0% 16%; /* #2A2A2A */
+    
+    /* Premium radius */
+    --radius: 0.75rem; /* 12px */
+    --radius-button: 0.625rem; /* 10px */
+
+    /* Sidebar (if used) */
+    --sidebar-background: 213 66% 33%;
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-primary: 179 70% 39%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 213 60% 44%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 213 66% 40%;
+    --sidebar-ring: 179 70% 39%;
+  }
+
+  .dark {
+    /* Dark mode - Premium medical aesthetic */
+    --background: 214 60% 11%;
+    --background-soft: 214 60% 8%;
+    --foreground: 0 0% 95%;
+    
+    --primary: 213 60% 44%;
+    --primary-foreground: 0 0% 100%;
+    --primary-light: 213 60% 54%;
+    
+    --card: 214 60% 14%;
+    --card-foreground: 0 0% 95%;
+    
+    --popover: 214 60% 14%;
+    --popover-foreground: 0 0% 95%;
+    
+    --secondary: 214 60% 18%;
+    --secondary-foreground: 0 0% 95%;
+    
+    --muted: 214 60% 18%;
+    --muted-foreground: 0 0% 65%;
+    
+    --accent: 179 70% 39%;
+    --accent-foreground: 0 0% 100%;
+    
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    
+    --warning: 43 100% 50%;
+    --warning-foreground: 0 0% 0%;
+    
+    --border: 214 60% 20%;
+    --input: 214 60% 20%;
+    --ring: 179 70% 39%;
+    
+    --text-light: 215 20% 65%;
+    --text-muted: 215 16% 67%;
+    --text-headline: 0 0% 90%;
+    
+    --sidebar-background: 214 60% 10%;
+    --sidebar-foreground: 0 0% 95%;
+    --sidebar-primary: 179 70% 39%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 213 60% 44%;
+    --sidebar-accent-foreground: 0 0% 95%;
+    --sidebar-border: 214 60% 20%;
+    --sidebar-ring: 179 70% 39%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
